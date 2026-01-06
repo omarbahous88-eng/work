@@ -1,4 +1,5 @@
 name=str(input("entrer ton nom"))
 age=int(input("entrer ton age"))
 job=str(input("entrer ton travail"))
-print("ton nom , ton age et ton travail sont:",name,age,job)
+height=float(input("entrer ta longueur"))
+print("ton nom , ton age ,travail sont et ta taille sont :",name,age,job,height)
