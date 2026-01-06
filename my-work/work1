@@ -1,0 +1,2 @@
+name=str(input("entrer ton nom"))
+print("ton nom est:",name)
