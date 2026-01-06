@@ -1,3 +1,4 @@
 name=str(input("entrer ton nom"))
 age=int(input("entrer ton age"))
-print("ton nom et ton age sont:",name,age)
+job=str(input("entrer ton travail"))
+print("ton nom , ton age et ton travail sont:",name,age,job)
